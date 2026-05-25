@@ -1,0 +1,45 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.Python
+
+# Cache y temporales
+.cache/
+.tour_video_tmp/
+*.mp4.tmp
+resumen_seleccionadas_audio.m4a
+
+# Videos de salida y media
+*.mp4
+*.m4v
+*.webm
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# Imagenes
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.gif
+*.heic
+*.tif
+*.tiff
+
+# Audio (descargar con musica/descargar_fondo.bat)
+musica/*.mp3
+musica/*.wav
+musica/*.m4a
+
+# Assets: ignorar media; conservar estructura (.gitkeep, LEEME.txt)
+assets/**
+!assets/**/
+!assets/**/.gitkeep
+!assets/**/LEEME.txt

@@ -1,0 +1,3 @@
+Coloque aquí la captura del mapa (p. ej. Google Maps), fotos generales del condominio
+y el material de presentación que quiera mostrar antes del recorrido interior.
+Formatos admitidos: imágenes (jpg, png, webp, …) o video (mp4, mov, …).
